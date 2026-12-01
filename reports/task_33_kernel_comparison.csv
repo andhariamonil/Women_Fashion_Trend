@@ -1,0 +1,5 @@
+model,best_params,cv_pr_auc,cv_roc_auc,n_support_vectors,support_vector_share,fit_seconds,score_threshold,accuracy,balanced_accuracy,precision,recall,f1,cohen_kappa,mcc,roc_auc,pr_auc
+SVM linear,"{'C': 3.1622776601683795, 'class_weight': 'balanced'}",0.472731,0.658639,713.0,0.785242,0.182349,-0.478265,0.551155,0.607296,0.382514,0.752688,0.507246,0.169026,0.202372,0.677317,0.484643
+SVM poly,"{'C': 10, 'class_weight': 'balanced', 'coef0': 0, 'degree': 4, 'gamma': 'scale'}",0.520792,0.685795,706.0,0.777533,0.066657,-0.57253,0.623762,0.623733,0.423358,0.623656,0.504348,0.218648,0.229325,0.665796,0.448395
+SVM rbf,"{'C': 10, 'class_weight': None, 'gamma': 0.1}",0.548773,0.704677,740.0,0.814978,0.065315,-0.602138,0.610561,0.632181,0.418301,0.688172,0.520325,0.224089,0.243871,0.725653,0.572887
+Logistic (Task 30),none/ElasticNet C=0.01,,,,,,0.29,0.537954,0.594777,0.372973,0.741935,0.496403,0.148603,0.179291,0.659754,0.488014

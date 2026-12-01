@@ -1,0 +1,2 @@
+task,status,run_at,best_kernel,best_cv_pr_auc,best_params,holdout_roc_auc,holdout_pr_auc,holdout_mcc,support_vector_share,logistic_holdout_roc_auc,pca_variance_in_2d_view,output_dataset
+Task 33 - SVM kernels,completed,2026-12-01T08:19:26,rbf,0.5488,"{'C': 10, 'class_weight': None, 'gamma': 0.1}",0.7257,0.5729,0.2439,0.815,0.6598,0.222,womens_clothing_svm_predictions.csv

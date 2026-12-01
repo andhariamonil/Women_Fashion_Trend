@@ -1,0 +1,2 @@
+task,status,run_at,model,holdout_n,positive_rate,threshold_f1opt,accuracy,precision,recall,f1,cohen_kappa,mcc,roc_auc,roc_auc_ci,pr_auc,permutation_p_auc,kappa_band,output_dataset
+Task 31 - Classification evaluation,completed,2026-12-01T08:15:20,Logistic none/ElasticNet C=0.01,303,0.3069,0.29,0.538,0.373,0.7419,0.4964,0.1486,0.1793,0.6598,"[0.602, 0.720]",0.488,0.0005,slight,womens_clothing_classification_predictions.csv

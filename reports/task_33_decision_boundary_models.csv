@@ -1,0 +1,7 @@
+view,kernel,holdout_roc_auc_2d,holdout_roc_auc_full,variance_kept,support_vectors
+PCA-2D,linear,0.556887,0.677317,0.222413,818
+PCA-2D,poly,0.46682,0.665796,0.222413,848
+PCA-2D,rbf,0.581004,0.725653,0.222413,593
+"top-2 features (merchant_rating, tag_rarity)",linear,0.659089,0.677317,,743
+"top-2 features (merchant_rating, tag_rarity)",poly,0.531644,0.665796,,868
+"top-2 features (merchant_rating, tag_rarity)",rbf,0.60809,0.725653,,550
