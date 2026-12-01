@@ -1,0 +1,25 @@
+setting,trees_used,fit_seconds,holdout_roc_auc,holdout_pr_auc,holdout_logloss,time_saved_pct,table,learning_rate,best_n_trees,best_val_logloss,val_roc_auc_at_best,val_roc_auc_at_600,overfit_penalty_logloss_at_600,max_depth,subsample,model,trees
+no early stopping (600 trees),600.0,1.338621,0.735177,0.560691,0.655173,0.0,early_stopping_vs_none,,,,,,,,,,
+early stopping (patience 25),56.0,0.113936,0.703379,0.508742,0.567475,91.488556,early_stopping_vs_none,,,,,,,,,,
+,,,,,,,learning_rate_study,0.3,13.0,0.560033,0.713294,0.719104,0.745333,,,,
+,,,,,,,learning_rate_study,0.1,32.0,0.570237,0.681831,0.726049,0.147163,,,,
+,,,,,,,learning_rate_study,0.03,228.0,0.55792,0.723214,0.731718,0.013151,,,,
+,,,,,,,learning_rate_study,0.01,599.0,0.56442,0.714002,0.714002,5e-06,,,,
+,58.0,0.064918,0.679339,0.460343,0.579788,,depth_subsample_grid,,,,,,,1.0,1.0,,
+,44.0,0.045082,0.682924,0.469762,0.576246,,depth_subsample_grid,,,,,,,1.0,0.8,,
+,42.0,0.042547,0.675448,0.49477,0.574829,,depth_subsample_grid,,,,,,,1.0,0.5,,
+,55.0,0.089189,0.679467,0.463302,0.577373,,depth_subsample_grid,,,,,,,2.0,1.0,,
+,40.0,0.064713,0.70087,0.480732,0.56882,,depth_subsample_grid,,,,,,,2.0,0.8,,
+,41.0,0.058244,0.697184,0.497291,0.568084,,depth_subsample_grid,,,,,,,2.0,0.5,,
+,94.0,0.206594,0.691449,0.472394,0.58125,,depth_subsample_grid,,,,,,,3.0,1.0,,
+,56.0,0.108308,0.703379,0.508742,0.567475,,depth_subsample_grid,,,,,,,3.0,0.8,,
+,44.0,0.067885,0.671685,0.484112,0.582889,,depth_subsample_grid,,,,,,,3.0,0.5,,
+,61.0,0.205729,0.72381,0.521935,0.569097,,depth_subsample_grid,,,,,,,5.0,1.0,,
+,53.0,0.158641,0.710343,0.511815,0.576956,,depth_subsample_grid,,,,,,,5.0,0.8,,
+,44.0,0.108153,0.673579,0.476942,0.595142,,depth_subsample_grid,,,,,,,5.0,0.5,,
+,30.0,0.161436,0.715771,0.521501,0.591686,,depth_subsample_grid,,,,,,,7.0,1.0,,
+,40.0,0.191375,0.716795,0.544976,0.583979,,depth_subsample_grid,,,,,,,7.0,0.8,,
+,38.0,0.140781,0.689196,0.478022,0.606573,,depth_subsample_grid,,,,,,,7.0,0.5,,
+,,2.293527,,,,,efficiency,,,,,,,,,"GB, no early stopping",600.0
+,,0.179615,0.690732,,,,efficiency,,,,,,,,,"GB, early stopping (tuned)",35.0
+,,0.191647,0.711572,,,,efficiency,,,,,,,,,HistGradientBoosting + early stopping,33.0

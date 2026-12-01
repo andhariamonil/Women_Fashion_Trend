@@ -1,0 +1,11 @@
+model,data,n,seconds,roc_auc_pooled,roc_auc_ci_low,roc_auc_ci_high,pr_auc_pooled,balanced_accuracy,f1,mcc,accuracy,table,true_auc,kfold10_pooled_auc_bias,kfold10_mean_fold_auc_bias,loocv_auc_bias,kfold10_pooled_auc_sd,loocv_auc_sd,comparison,mean_auc_diff,t_corrected,p_value,significant_5pct,wins_of_50_folds
+Logistic,full data,1211.0,4.6203,0.673031,0.644513,0.704718,0.476204,0.625145,0.503902,0.233225,0.632535,loocv,,,,,,,,,,,,
+SVM-RBF,full data,1211.0,21.218631,0.700487,0.669267,0.728862,0.494544,0.640372,0.516432,0.265071,0.659785,loocv,,,,,,,,,,,,
+RandomForest,200-row subsample,200.0,15.435431,0.683848,0.610647,0.761355,0.454622,0.609864,0.459016,0.22176,0.67,loocv,,,,,,,,,,,,
+,,50.0,,,,,,,,,,small_data_bias,0.577115,-0.043782,-0.024615,-0.048354,0.098443,0.107353,,,,,,
+,,100.0,,,,,,,,,,small_data_bias,0.591022,-0.009722,-0.007212,-0.017156,0.079703,0.078554,,,,,,
+,,200.0,,,,,,,,,,small_data_bias,0.629619,-0.019731,-0.018328,-0.01141,0.058857,0.046702,,,,,,
+,,400.0,,,,,,,,,,small_data_bias,0.646133,0.000531,0.002848,0.001318,0.027245,0.026788,,,,,,
+,,,,,,,,,,,,paired_tests,,,,,,,RandomForest - Logistic,0.064977,4.533581,3.7e-05,True,49.0
+,,,,,,,,,,,,paired_tests,,,,,,,SVM-RBF - Logistic,0.017684,1.72347,0.091109,False,40.0
+,,,,,,,,,,,,paired_tests,,,,,,,RandomForest - SVM-RBF,0.047293,3.129565,0.002948,True,48.0

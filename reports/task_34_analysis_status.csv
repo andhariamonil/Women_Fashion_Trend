@@ -1,0 +1,2 @@
+task,status,run_at,rows,schemes,logistic_strat10_auc,logistic_strat10_auc_sd,logistic_loocv_auc,seed_sd_strat5,seed_sd_strat10,small_n50_loocv_bias,any_model_difference_significant,output_dataset
+Task 34 - Cross-validation strategies,completed,2026-12-01T08:26:51,1211,5,0.6747,0.053,0.673,0.0063,0.0038,-0.0484,True,womens_clothing_cv_fold_assignments.csv

@@ -1,0 +1,9 @@
+model,threshold,accuracy,balanced_accuracy,precision,recall,specificity,f1,f2,cohen_kappa,mcc,roc_auc,pr_auc,tp,fp,tn,fn,brier,log_loss,table,pr_auc_vs_baseline
+XGBoost default,0.19,0.537954,0.636713,0.389671,0.892473,0.380952,0.542484,0.709402,0.20113,0.275981,0.741577,0.555498,83.0,130.0,80.0,10.0,0.186666,0.54972,xgb_default_vs_tuned,
+XGBoost tuned (Bayesian),0.48,0.481848,0.58126,0.354545,0.83871,0.32381,0.498403,0.658784,0.117732,0.168076,0.671557,0.470026,78.0,142.0,68.0,15.0,0.24347,0.680076,xgb_default_vs_tuned,
+SVM best kernel (Task 33),,,,,,,,,,,0.725653,0.572887,,,,,,,leaderboard,0.265956
+Random Forest (Task 32),,,,,,,,,,,0.741679,0.570026,,,,,,,leaderboard,0.263095
+XGBoost default,,,,,,,,,,,0.741577,0.555498,,,,,,,leaderboard,0.248567
+Gradient Boosting (Task 35),,,,,,,,,,,0.690732,0.502154,,,,,,,leaderboard,0.195223
+Logistic (Task 30/32),,,,,,,,,,,0.659754,0.488014,,,,,,,leaderboard,0.181083
+XGBoost tuned (Bayesian),,,,,,,,,,,0.671557,0.470026,,,,,,,leaderboard,0.163096

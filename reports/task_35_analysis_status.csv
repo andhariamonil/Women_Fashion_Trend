@@ -1,0 +1,2 @@
+task,status,run_at,max_trees,patience,best_params,trees_used_best,best_cv_pr_auc,holdout_roc_auc,holdout_pr_auc,holdout_mcc,no_early_stop_holdout_auc,early_stop_time_saved_pct,output_dataset
+Task 35 - Gradient boosting with early stopping,completed,2026-12-01T08:28:08,600,25,"{'learning_rate': 0.3, 'max_depth': 5, 'max_features': None, 'min_samples_leaf': 1, 'subsample': 1.0}",35,0.5185,0.6907,0.5022,0.2942,0.7352,91.5,womens_clothing_gb_predictions.csv
