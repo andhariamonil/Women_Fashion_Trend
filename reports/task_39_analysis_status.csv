@@ -1,0 +1,2 @@
+task,status,run_at,n_models,best_balanced,p_best_ranks_first_balanced,best_roc_auc_model,best_roc_auc,fastest_model,pareto_optimal,mean_kendall_tau_scenarios,random_baseline_roc_auc,random_baseline_pr_auc,html,output_dataset
+Task 39 - Model comparison summary,completed,2026-12-02T16:06:18,7,RandomForest,0.7,RandomForest,0.7417,Logistic (RFE-reduced),RandomForest;SVM-rbf;XGBoost;Logistic (RFE-reduced),0.365,0.5,0.3069,task_39_model_comparison.html,womens_clothing_model_comparison_predictions.csv

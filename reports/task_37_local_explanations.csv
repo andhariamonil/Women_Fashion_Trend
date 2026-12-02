@@ -1,0 +1,111 @@
+case,row_in_holdout,model,rank,feature,feature_value,shap
+True positive (confident hit),267,Logistic,1,merchant_rating,4.39831,0.464648
+True positive (confident hit),267,Logistic,2,tag_rarity,8.667532,0.187512
+True positive (confident hit),267,Logistic,3,discount_pct,0.846154,0.0
+True positive (confident hit),267,Logistic,4,log_price,1.609438,-0.0
+True positive (confident hit),267,Logistic,5,price_to_retail,0.153846,-0.0
+True positive (confident hit),267,RandomForest,1,merchant_rating,4.39831,0.133821
+True positive (confident hit),267,RandomForest,2,tag_rarity,8.667532,0.07551
+True positive (confident hit),267,RandomForest,3,discount_x_ads,0.846154,0.036842
+True positive (confident hit),267,RandomForest,4,merchant_quality_x_size,41.549763,0.034761
+True positive (confident hit),267,RandomForest,5,price_to_retail,0.153846,-0.014875
+True positive (confident hit),267,GradientBoosting,1,merchant_rating,4.39831,1.972451
+True positive (confident hit),267,GradientBoosting,2,title_words,13.0,-0.791507
+True positive (confident hit),267,GradientBoosting,3,tag_rarity,8.667532,0.568222
+True positive (confident hit),267,GradientBoosting,4,discount_x_ads,0.846154,0.514327
+True positive (confident hit),267,GradientBoosting,5,merchant_quality_x_size,41.549763,0.321902
+True positive (confident hit),267,HistGB,1,merchant_rating,4.39831,1.042284
+True positive (confident hit),267,HistGB,2,tag_rarity,8.667532,0.494336
+True positive (confident hit),267,HistGB,3,discount_x_ads,0.846154,0.357943
+True positive (confident hit),267,HistGB,4,merchant_quality_x_size,41.549763,0.149835
+True positive (confident hit),267,HistGB,5,log_merchant_ratings,9.446755,0.094385
+True positive (confident hit),267,XGBoost,1,merchant_rating,4.39831,0.136447
+True positive (confident hit),267,XGBoost,2,tag_rarity,8.667532,0.050011
+True positive (confident hit),267,XGBoost,3,title_words,13.0,-0.012228
+True positive (confident hit),267,XGBoost,4,title_caps_ratio,0.181818,0.010257
+True positive (confident hit),267,XGBoost,5,merchant_quality_x_size,41.549763,0.010048
+False positive (false alarm),46,Logistic,1,merchant_rating,4.253287,0.253465
+False positive (false alarm),46,Logistic,2,tag_rarity,7.51642,0.115865
+False positive (false alarm),46,Logistic,3,discount_pct,0.798165,0.0
+False positive (false alarm),46,Logistic,4,log_price,2.484907,0.0
+False positive (false alarm),46,Logistic,5,price_to_retail,0.201835,-0.0
+False positive (false alarm),46,RandomForest,1,merchant_rating,4.253287,0.084422
+False positive (false alarm),46,RandomForest,2,tag_rarity,7.51642,0.054166
+False positive (false alarm),46,RandomForest,3,merchant_quality_x_size,46.675192,0.030409
+False positive (false alarm),46,RandomForest,4,title_keyword_stuffing,0.3125,0.027292
+False positive (false alarm),46,RandomForest,5,title_caps_ratio,0.130435,0.019524
+False positive (false alarm),46,SVM-rbf,1,merchant_rating,4.253287,0.369174
+False positive (false alarm),46,SVM-rbf,2,title_keyword_stuffing,0.3125,0.313799
+False positive (false alarm),46,SVM-rbf,3,n_tags,12.0,0.283527
+False positive (false alarm),46,SVM-rbf,4,tag_rarity,7.51642,0.188805
+False positive (false alarm),46,SVM-rbf,5,log_retail_price,4.016383,0.178243
+False positive (false alarm),46,GradientBoosting,1,title_keyword_stuffing,0.3125,0.755034
+False positive (false alarm),46,GradientBoosting,2,merchant_rating,4.253287,0.725778
+False positive (false alarm),46,GradientBoosting,3,tag_rarity,7.51642,0.678439
+False positive (false alarm),46,GradientBoosting,4,title_caps_ratio,0.130435,0.535711
+False positive (false alarm),46,GradientBoosting,5,merchant_quality_x_size,46.675192,0.212808
+False positive (false alarm),46,HistGB,1,merchant_rating,4.253287,0.595766
+False positive (false alarm),46,HistGB,2,tag_rarity,7.51642,0.342024
+False positive (false alarm),46,HistGB,3,title_caps_ratio,0.130435,0.197047
+False positive (false alarm),46,HistGB,4,merchant_quality_x_size,46.675192,0.160375
+False positive (false alarm),46,HistGB,5,discount_pct,0.798165,0.093337
+False positive (false alarm),46,XGBoost,1,merchant_rating,4.253287,0.116734
+False positive (false alarm),46,XGBoost,2,tag_rarity,7.51642,0.056578
+False positive (false alarm),46,XGBoost,3,log_retail_price,4.016383,0.026694
+False positive (false alarm),46,XGBoost,4,merchant_quality_x_size,46.675192,0.010048
+False positive (false alarm),46,XGBoost,5,discount_pct,0.798165,0.00983
+False negative (missed),9,Logistic,1,merchant_rating,4.000143,-0.115164
+False negative (missed),9,Logistic,2,tag_rarity,4.743684,-0.056715
+False negative (missed),9,Logistic,3,discount_pct,-0.1,-0.0
+False negative (missed),9,Logistic,4,log_price,2.484907,0.0
+False negative (missed),9,Logistic,5,price_to_retail,1.1,0.0
+False negative (missed),9,RandomForest,1,tag_rarity,4.743684,-0.074345
+False negative (missed),9,RandomForest,2,title_caps_ratio,0.011628,-0.065414
+False negative (missed),9,RandomForest,3,merchant_rating,4.000143,-0.065061
+False negative (missed),9,RandomForest,4,title_words,15.0,-0.027014
+False negative (missed),9,RandomForest,5,log_retail_price,2.397895,-0.023206
+False negative (missed),9,GradientBoosting,1,merchant_quality_x_size,38.173447,-0.373507
+False negative (missed),9,GradientBoosting,2,merchant_rating,4.000143,-0.222685
+False negative (missed),9,GradientBoosting,3,title_words,15.0,-0.193571
+False negative (missed),9,GradientBoosting,4,tag_rarity,4.743684,-0.150086
+False negative (missed),9,GradientBoosting,5,ship_to_price,0.272727,0.143188
+False negative (missed),9,HistGB,1,tag_rarity,4.743684,-0.28503
+False negative (missed),9,HistGB,2,merchant_rating,4.000143,-0.271305
+False negative (missed),9,HistGB,3,title_caps_ratio,0.011628,-0.237617
+False negative (missed),9,HistGB,4,title_words,15.0,-0.236132
+False negative (missed),9,HistGB,5,merchant_quality_x_size,38.173447,-0.114443
+False negative (missed),9,XGBoost,1,tag_rarity,4.743684,-0.074071
+False negative (missed),9,XGBoost,2,merchant_rating,4.000143,-0.061074
+False negative (missed),9,XGBoost,3,title_caps_ratio,0.011628,-0.027596
+False negative (missed),9,XGBoost,4,title_words,15.0,-0.024803
+False negative (missed),9,XGBoost,5,log_retail_price,2.397895,-0.011478
+True negative,298,Logistic,1,merchant_rating,3.870918,-0.303343
+True negative,298,Logistic,2,tag_rarity,4.588103,-0.066399
+True negative,298,Logistic,3,discount_pct,-0.142857,-0.0
+True negative,298,Logistic,4,log_price,2.197225,0.0
+True negative,298,Logistic,5,price_to_retail,1.142857,0.0
+True negative,298,RandomForest,1,merchant_rating,3.870918,-0.108971
+True negative,298,RandomForest,2,tag_rarity,4.588103,-0.099576
+True negative,298,RandomForest,3,title_caps_ratio,0.037975,-0.048338
+True negative,298,RandomForest,4,n_tags,12.0,-0.040551
+True negative,298,RandomForest,5,merchant_quality_x_size,33.103268,-0.037836
+True negative,298,SVM-rbf,1,n_tags,12.0,0.386105
+True negative,298,SVM-rbf,2,title_caps_ratio,0.037975,-0.350269
+True negative,298,SVM-rbf,3,title_keyword_stuffing,0.294118,0.253449
+True negative,298,SVM-rbf,4,price_to_retail,1.142857,0.215643
+True negative,298,SVM-rbf,5,size_S,1.0,0.214955
+True negative,298,GradientBoosting,1,merchant_rating,3.870918,-0.823937
+True negative,298,GradientBoosting,2,tag_rarity,4.588103,-0.525476
+True negative,298,GradientBoosting,3,title_caps_ratio,0.037975,-0.454051
+True negative,298,GradientBoosting,4,n_tags,12.0,-0.419182
+True negative,298,GradientBoosting,5,title_keyword_stuffing,0.294118,0.322023
+True negative,298,HistGB,1,merchant_rating,3.870918,-0.325853
+True negative,298,HistGB,2,tag_rarity,4.588103,-0.287546
+True negative,298,HistGB,3,n_tags,12.0,-0.251631
+True negative,298,HistGB,4,title_caps_ratio,0.037975,-0.236318
+True negative,298,HistGB,5,merchant_quality_x_size,33.103268,-0.138267
+True negative,298,XGBoost,1,merchant_rating,3.870918,-0.085424
+True negative,298,XGBoost,2,tag_rarity,4.588103,-0.072442
+True negative,298,XGBoost,3,title_caps_ratio,0.037975,-0.027596
+True negative,298,XGBoost,4,title_keyword_stuffing,0.294118,-0.019136
+True negative,298,XGBoost,5,log_retail_price,2.079442,-0.011478

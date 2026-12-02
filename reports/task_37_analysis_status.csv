@@ -1,0 +1,2 @@
+task,status,run_at,models,holdout_rows,svm_rows_explained,top_feature_consensus,mean_pairwise_rank_corr,mean_per_product_agreement,focus_model,output_dataset
+Task 37 - SHAP interpretation,completed,2026-12-02T15:56:29,Logistic;RandomForest;SVM-rbf;GradientBoosting;HistGB;XGBoost,303,80,merchant_rating,0.64,0.388,XGBoost,womens_clothing_shap_values.csv

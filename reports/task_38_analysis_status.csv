@@ -1,0 +1,2 @@
+task,status,run_at,n_features_all,best_method_logistic,k_selected,reduction_pct,cv_auc_all_logistic,holdout_auc_all,holdout_auc_selected,pca_components_90pct_variance,stable_features_all_methods,output_dataset
+Task 38 - Feature selection and retraining,completed,2026-12-02T16:02:33,26,RFE-RF,3,88.5,0.6615,0.667,0.6678,17,merchant_rating;tag_rarity;title_caps_ratio,womens_clothing_recommendation_selected.csv

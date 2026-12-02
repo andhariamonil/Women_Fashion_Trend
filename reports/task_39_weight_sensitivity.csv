@@ -1,0 +1,9 @@
+scenario,roc_auc,pr_auc,f1,mcc,accuracy,cv_auc_sd,train_seconds,infer_ms_per_1000,model_size_kb,interpretability,table,balanced,accuracy-first,speed-first,interpretability-first
+balanced,0.22,0.15,0.13,0.1,0.05,0.1,0.12,0.05,0.03,0.05,weights,,,,
+accuracy-first,0.3,0.2,0.18,0.15,0.05,0.12,0.0,0.0,0.0,0.0,weights,,,,
+speed-first,0.25,0.1,0.1,0.0,0.0,0.0,0.3,0.2,0.05,0.0,weights,,,,
+interpretability-first,0.2,0.1,0.1,0.1,0.0,0.05,0.0,0.0,0.0,0.45,weights,,,,
+balanced,,,,,,,,,,,kendall_tau,1.0,0.809524,0.333333,0.52381
+accuracy-first,,,,,,,,,,,kendall_tau,0.809524,1.0,0.142857,0.333333
+speed-first,,,,,,,,,,,kendall_tau,0.333333,0.142857,1.0,0.047619
+interpretability-first,,,,,,,,,,,kendall_tau,0.52381,0.333333,0.047619,1.0

@@ -1,0 +1,8 @@
+model,p_rank1_balanced,p_rank1_accuracy-first,p_rank1_speed-first,p_rank1_interpretability-first,mean_rank_balanced,rank_ci_low_balanced,rank_ci_high_balanced
+RandomForest,0.7,0.8,0.0,0.923333,1.353333,1.0,2.0
+SVM-rbf,0.263333,0.173333,0.486667,0.0,2.516667,1.0,6.0
+GradientBoosting,0.033333,0.026667,0.113333,0.04,3.08,2.0,6.0
+Logistic,0.003333,0.0,0.4,0.03,4.543333,2.95,6.0
+HistGB,0.0,0.0,0.0,0.0,4.996667,3.0,7.0
+Logistic (RFE-reduced),0.0,0.0,0.0,0.006667,5.61,3.0,7.0
+XGBoost,0.0,0.0,0.0,0.0,5.9,4.0,7.0
