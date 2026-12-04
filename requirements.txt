@@ -13,10 +13,16 @@ shap>=0.44
 statsmodels>=0.14
 optuna>=3.5
 imbalanced-learn>=0.11
+xgboost>=2.0
+joblib
+spacy>=3.7
+wordcloud>=1.9
+networkx>=3.0
+# after installing: python -m spacy download en_core_web_sm
+# optional for Task 42 ONNX Runtime comparison: onnx onnxruntime
 jupyter
 ipykernel
 nbformat
 # Task 16 (fine-tuned DistilBERT). Optional: without these the notebook falls back to TF-IDF + LogReg.
 torch>=2.0
 transformers>=4.38
-Xgboost>=1.7

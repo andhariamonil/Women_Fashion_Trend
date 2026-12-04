@@ -1,0 +1,2 @@
+task,status,run_at,titles_labelled,positive,negative,terms,neutral_removed,significant_terms_fdr,null_95pct_abs_z,exploratory_mode,split_half_corr_selected,cohesive_bigrams,cohesive_trigrams,figures_dir,output_dataset
+Task 41 - TF-IDF word clouds with n-grams,completed,2026-12-04T07:55:08,884,441,443,2500,637,1863,1.482,False,0.732,345,223,reports/figures,womens_clothing_text_polarity_lexicon.csv

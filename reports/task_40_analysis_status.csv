@@ -1,0 +1,2 @@
+task,status,run_at,titles,spacy_model,entity_token_share,ner_tokens_dropped,long_entities_original_case,long_entities_lowercased,tokens_rescued_by_pos_rule,vocab_surface,vocab_lemma,vocab_stem,best_variant_by_cv_auc,best_cv_auc,final_variant_cv_auc,ultra_common_words,output_dataset
+Task 40 - Advanced text preprocessing,completed,2026-12-04T07:52:39,1793,en_core_web_sm,0.1617,1191,222,68,151,1797,1709,1568,V1 standard stop list + stemming,0.8237,0.8215,,womens_clothing_text_clean.csv

@@ -1,0 +1,47 @@
+rule,titles_changed,share,table
+separators,711.0,0.3965,rule_hits
+protected phrases,488.0,0.2722,rule_hits
+size tags,401.0,0.2236,rule_hits
+spelling variants,345.0,0.1924,rule_hits
+years,241.0,0.1344,rule_hits
+possessives,82.0,0.0457,rule_hits
+emoji and symbols,43.0,0.024,rule_hits
+marketing boilerplate,28.0,0.0156,rule_hits
+units and counts,19.0,0.0106,rule_hits
+percent and prices,1.0,0.0006,rule_hits
+off shoulder,,,protected_phrases
+cold shoulder,,,protected_phrases
+one shoulder,,,protected_phrases
+plus size,,,protected_phrases
+high waist,,,protected_phrases
+high waisted,,,protected_phrases
+low waist,,,protected_phrases
+v neck,,,protected_phrases
+o neck,,,protected_phrases
+round neck,,,protected_phrases
+cut out,,,protected_phrases
+open back,,,protected_phrases
+lace up,,,protected_phrases
+push up,,,protected_phrases
+one piece,,,protected_phrases
+two piece,,,protected_phrases
+short sleeve,,,protected_phrases
+long sleeve,,,protected_phrases
+half sleeve,,,protected_phrases
+three quarter sleeve,,,protected_phrases
+see through,,,protected_phrases
+wide leg,,,protected_phrases
+pencil skirt,,,protected_phrases
+t shirt,,,protected_phrases
+tank top,,,protected_phrases
+crop top,,,protected_phrases
+swim suit,,,protected_phrases
+high quality,,,protected_phrases
+low cut,,,protected_phrases
+off the shoulder,,,protected_phrases
+front zip,,,protected_phrases
+side slit,,,protected_phrases
+a line,,,protected_phrases
+bodycon dress,,,protected_phrases
+no sleeve,,,protected_phrases
+free size,,,protected_phrases

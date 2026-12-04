@@ -1,0 +1,7 @@
+variant,avg_tokens_per_title,empty_titles_pct,vocab_unigrams,tfidf_features_min_df3,cv_roc_auc,cv_roc_auc_sd
+V0 lower-case words only,20.258226,0.0,1784,2557,0.81374,0.023274
+V1 standard stop list + stemming,17.696598,0.0,1562,2373,0.823659,0.024092
+V2 domain cleaning + standard stop list + lemma,17.696598,0.0,1703,2452,0.82228,0.021235
+V3 + NER filter,17.140547,0.0,1551,2362,0.820969,0.022609
+V4 + POS-aware stop words (final),17.224763,0.0,1557,2386,0.821471,0.022635
+V5 + ultra-common words removed,17.224763,0.0,1557,2386,0.821471,0.022635
